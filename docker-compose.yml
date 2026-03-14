@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+  # SQL Server Database
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: internship-db
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=YourStrong!Passw0rd
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver-data:/var/opt/mssql
+    networks:
+      - internship-network
+
+  # ASP.NET Core WebAPI
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: internship-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=InternshipPortalDb;User Id=sa;Password=YourStrong!Passw0rd;TrustServerCertificate=True
+      - Jwt__Key=SuperSecretKeyForInternshipPortal2025!@#$$%
+      - Jwt__Issuer=InternshipPortal
+      - Jwt__Audience=InternshipPortalUsers
+    ports:
+      - "5000:5000"
+    depends_on:
+      - sqlserver
+    networks:
+      - internship-network
+    restart: on-failure
+
+  # Angular Client
+  client:
+    build:
+      context: .
+      dockerfile: Dockerfile.client
+    container_name: internship-client
+    ports:
+      - "4200:80"
+    depends_on:
+      - api
+    networks:
+      - internship-network
+
+volumes:
+  sqlserver-data:
+
+networks:
+  internship-network:
+    driver: bridge

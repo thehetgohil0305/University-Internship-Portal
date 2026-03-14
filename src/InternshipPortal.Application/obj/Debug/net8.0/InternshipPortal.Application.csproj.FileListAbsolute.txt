@@ -1,0 +1,15 @@
+D:\.net\InternshipPortal\src\InternshipPortal.Application\bin\Debug\net8.0\InternshipPortal.Application.deps.json
+D:\.net\InternshipPortal\src\InternshipPortal.Application\bin\Debug\net8.0\InternshipPortal.Application.dll
+D:\.net\InternshipPortal\src\InternshipPortal.Application\bin\Debug\net8.0\InternshipPortal.Application.pdb
+D:\.net\InternshipPortal\src\InternshipPortal.Application\bin\Debug\net8.0\InternshipPortal.Domain.dll
+D:\.net\InternshipPortal\src\InternshipPortal.Application\bin\Debug\net8.0\InternshipPortal.Domain.pdb
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\InternshipPortal.Application.csproj.AssemblyReference.cache
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\InternshipPortal.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\InternshipPortal.Application.AssemblyInfoInputs.cache
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\InternshipPortal.Application.AssemblyInfo.cs
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\InternshipPortal.Application.csproj.CoreCompileInputs.cache
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\Internsh.11F6E965.Up2Date
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\InternshipPortal.Application.dll
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\refint\InternshipPortal.Application.dll
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\InternshipPortal.Application.pdb
+D:\.net\InternshipPortal\src\InternshipPortal.Application\obj\Debug\net8.0\ref\InternshipPortal.Application.dll

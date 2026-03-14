@@ -1,0 +1,11 @@
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\bin\Debug\net8.0\InternshipPortal.Domain.deps.json
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\bin\Debug\net8.0\InternshipPortal.Domain.dll
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\bin\Debug\net8.0\InternshipPortal.Domain.pdb
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\obj\Debug\net8.0\InternshipPortal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\obj\Debug\net8.0\InternshipPortal.Domain.AssemblyInfoInputs.cache
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\obj\Debug\net8.0\InternshipPortal.Domain.AssemblyInfo.cs
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\obj\Debug\net8.0\InternshipPortal.Domain.csproj.CoreCompileInputs.cache
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\obj\Debug\net8.0\InternshipPortal.Domain.dll
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\obj\Debug\net8.0\refint\InternshipPortal.Domain.dll
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\obj\Debug\net8.0\InternshipPortal.Domain.pdb
+D:\.net\InternshipPortal\src\InternshipPortal.Domain\obj\Debug\net8.0\ref\InternshipPortal.Domain.dll
